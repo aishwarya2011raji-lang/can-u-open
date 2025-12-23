@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Adhithya 💖💌</title>
+<style>
+body {font-family:'Arial',sans-serif;margin:0;padding:0;background:#ffe6f0;color:#333;overflow-x:hidden;}
+.page {display:none;padding:50px 20px;text-align:center;}
+.active {display:block;}
+button {padding:12px 25px;margin:15px;font-size:16px;border:none;border-radius:25px;cursor:pointer;background:#ff66b2;color:white;transition:0.3s;}
+button:hover {background:#ff3399;}
+.bar {margin:20px auto;padding:25px 20px;width:80%;background:#ffb3d9;border-radius:15px;cursor:pointer;font-weight:bold;font-size:18px;line-height:1.6;word-wrap:break-word;text-align:center;}
+.flip-container {perspective:1000px;margin:20px auto;}
+.flipper {position:relative;width:300px;height:300px;text-align:center;transition:0.8s;transform-style:preserve-3d;margin:20px auto;}
+.flipper.flip {transform:rotateY(180deg);}
+.front,.back {position:absolute;width:300px;height:300px;backface-visibility:hidden;border-radius:15px;display:flex;justify-content:center;align-items:center;padding:15px;box-shadow:0 5px 15px rgba(0,0,0,0.3);}
+.front {background:#ff99cc;color:white;font-size:20px;}
+.back {background:#fff;transform:rotateY(180deg);}
+.photo {width:100%;height:100%;object-fit:cover;border-radius:15px;}
+.pink-radio {display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin-top:20px;}
+.radio {position:relative;display:flex;align-items:center;gap:15px;cursor:pointer;padding:10px;background:#ff99cc;border-radius:15px;width:200px;transition:0.3s;}
+.radio:hover {background:#ff66b2;}
+.radio img {border-radius:50%;}
+.radio .wave {position:absolute;right:-15px;width:10px;height:10px;border-radius:50%;background:#ff3399;animation:none;}
+.radio.playing .wave {animation:wave 0.8s infinite alternate;}
+@keyframes wave {0%{transform:scale(1);opacity:0.5;}50%{transform:scale(1.5);opacity:1;}100%{transform:scale(1);opacity:0.5;}}
+.typing {font-size:20px;color:#333;margin:50px auto;max-width:80%;text-align:left;min-height:100px;}
+.pulling-quote {background:#ffccf2;padding:30px;margin-top:50px;border-radius:20px;font-size:22px;font-weight:bold;color:#ff3399;}
+</style>
+</head>
+<body>
+
+<!-- 1️⃣ Intro Page -->
+<div id="page1" class="page active">
+  <h1>Adhithya, I have something for you 💖💌</h1>
+  <p>(Can you try? 🌸✨)</p>
+  <button onclick="nextPage(2)">Yes 💗</button>
+  <button onclick="nextPage(2)">yes 💛</button>
+</div>
+
+<!-- 2️⃣ Compliment Bars Page -->
+<div id="page2" class="page">
+  <h2>Some things I love about you 💖✨</h2>
+  <div class="bar" data-text="You're adorable 💖🌸" onclick="revealBar(this)">Click to reveal 💌</div>
+  <div class="bar" data-text="Handsome 💛💖" onclick="revealBar(this)">Click to reveal 💌</div>
+  <div class="bar" data-text="Your smile looks amazing 💖✨" onclick="revealBar(this)">Click to reveal 💌</div>
+  <div class="bar" data-text="Your style is just amazing 💖💫" onclick="revealBar(this)">Click to reveal 💌</div>
+  <div class="bar" data-text="You make my day brighter 🌸💛" onclick="revealBar(this)">Click to reveal 💌</div>
+  <div class="bar" data-text="You're simply amazing 💖💗" onclick="revealBar(this)">Click to reveal 💌</div>
+  <button onclick="nextPage(3)">The next page of my heart 💖</button>
+</div>
+
+<!-- 3️⃣ Quotes → Photo Flip -->
+<div id="page3" class="page">
+  <h2>Quotes & Photos 💛✨</h2>
+  <div class="flip-container" onclick="flip(this)">
+    <div class="flipper">
+      <div class="front">You make me smile every day 🌸💖</div>
+      <div class="back"><img class="photo" src="photo1.jpg" alt="Photo 1"></div>
+    </div>
+  </div>
+  <div class="flip-container" onclick="flip(this)">
+    <div class="flipper">
+      <div class="front">Your laugh is so cute 💛✨</div>
+      <div class="back"><img class="photo" src="photo2.jpg" alt="Photo 2"></div>
+    </div>
+  </div>
+  <div class="flip-container" onclick="flip(this)">
+    <div class="flipper">
+      <div class="front">You're my sunshine 🌞💖</div>
+      <div class="back"><img class="photo" src="photo3.jpg" alt="Photo 3"></div>
+    </div>
+  </div>
+  <div class="flip-container" onclick="flip(this)">
+    <div class="flipper">
+      <div class="front">You look perfect 💖✨</div>
+      <div class="back"><img class="photo" src="photo4.jpg" alt="Photo 4"></div>
+    </div>
+  </div>
+  <div class="flip-container" onclick="flip(this)">
+    <div class="flipper">
+      <div class="front">You're simply amazing 💖✨</div>
+      <div class="back"><img class="photo" src="photo6.jpg" alt="Photo 5"></div>
+    </div>
+  </div>
+  <button onclick="nextPage(4)">Next → Songs for you 💖🎵</button>
+</div>
+
+<!-- 4️⃣ Songs Page with Pink Radios + Waves -->
+<div id="page4" class="page">
+  <h2>Songs for you 🎵💗</h2>
+  <div class="pink-radio">
+    <div class="radio" onclick="playSong('song1', this)"><img src="image1.jpeg" width="50" height="50"><span>Song 1 💖</span><div class="wave"></div></div>
+    <div class="radio" onclick="playSong('song2', this)"><img src="image1.jpeg" width="50" height="50"><span>Song 2 💗</span><div class="wave"></div></div>
+    <div class="radio" onclick="playSong('song3', this)"><img src="image1.jpeg" width="50" height="50"><span>Song 3 💖</span><div class="wave"></div></div>
+    <div class="radio" onclick="playSong('song4', this)"><img src="image1.jpeg" width="50" height="50"><span>Song 4 💗</span><div class="wave"></div></div>
+    <div class="radio" onclick="playSong('song5', this)"><img src="image1.jpeg" width="50" height="50"><span>Song 5 💖</span><div class="wave"></div></div>
+
+    <audio id="song1" src="song1.mp3"></audio>
+    <audio id="song2" src="song2.mp3"></audio>
+    <audio id="song3" src="song3.mp3"></audio>
+    <audio id="song4" src="song4.mp3"></audio>
+    <audio id="song5" src="song5.mp3"></audio>
+  </div>
+  <br>
+  <button onclick="nextPage(5)">Question in my heart 💖</button>
+</div>
+
+<!-- 5️⃣ Question Page -->
+<div id="page5" class="page">
+  <h2>Do I disturb you? 💌✨</h2>
+  <button onclick="nextPage(6)">Yes 💖</button>
+  <button onclick="nextPage(6)">No 💛</button>
+</div>
+
+<!-- 6️⃣ Sorry Page -->
+<div id="page6" class="page">
+  <h2>💛 Sorry if I disturbed you too much 💖</h2>
+  <p>I just like you a lot… 🌸💌</p>
+  <button onclick="nextPage(7)">Next → Soft Letter 💖</button>
+</div>
+
+<!-- 7️⃣ Soft Letter Page -->
+<div id="page7" class="page">
+  <h2>Letter for Adhithya 💌💖</h2>
+  <button onclick="typeLetter()">Click to reveal letter 🌸✨</button>
+  <div class="typing" id="letter"></div>
+  <div class="pulling-quote">
+    Be happy always and keep smiling… which keeps you too handsome 💖💗<br>
+    Byeeeeee 😌 If you have time, speak to me 💌
+  </div>
+</div>
+
+<script>
+function nextPage(num){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page'+num).classList.add('active');
+}
+
+// Compliment Bars Scratch Effect
+function revealBar(bar){
+  const text = bar.getAttribute('data-text');
+  bar.innerHTML = ""; // clear previous
+  let i = 0;
+  const interval = setInterval(()=>{
+    if(i < text.length){
+      bar.innerHTML += text.charAt(i); // innerHTML keeps spaces and emojis
+      i++;
+    } else {
+      clearInterval(interval);
+    }
+  }, 50);
+}
+
+// Flip Quotes
+function flip(container){
+  container.querySelector('.flipper').classList.toggle('flip');
+}
+
+// Typing Letter
+const letterText=" HELLO ADHI a sweet and short letter for you i dont know what to tell but want to speak with u just a little want to say this too this is done by me fully and none other and this is my first time doing this .....how is this?is it nice!? even if i think not to disturb you but i can't... and one more thing can u say what is ur plan on new year??plzzz 🙏🏻 waitt one more if u reply or select anything here i can't see what u selected because that code is too complicated if u have time just speak as a friend i think u will speak to strangers more than with me.....just wanted to tell u something and share with u and can't able to see ur story and notes also plzz can u make it able for me to see or else r u not posting anything??....😔😔 byeee byeee 🤗by aishu.. ";
+let index=0;
+const heartSound = new Audio("heart.mp3.mpeg");
+heartSound.loop = true;
+function typeLetter(){
+  const letterDiv=document.getElementById('letter');
+  letterDiv.innerHTML="";
+  index=0;
+  const interval=setInterval(()=>{
+    if(index<letterText.length){
+      letterDiv.innerHTML+=letterText.charAt(index);
+      index++;
+    } else {
+      clearInterval(interval);
+    }
+  },80);
+}
+
+// Play Songs with Waves
+function playSong(id, radioDiv){
+  for(let i=1;i<=5;i++){
+    let s=document.getElementById('song'+i);
+    s.pause();s.currentTime=0;
+    document.querySelectorAll('.radio')[i-1].classList.remove('playing');
+  }
+  document.getElementById(id).play();
+  radioDiv.classList.add('playing');
+}
+</script>
+
+</body>
+</html>
